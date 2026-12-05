@@ -2,9 +2,23 @@
   <img src="frontend/public/brand/regreen-logo-source.png" alt="ReGreen logo" width="420" />
 </p>
 
-# ReGreen
+<h1 align="center">ReGreen</h1>
 
-**A decision support platform for post-fire recovery analysis and intervention prioritization.**
+<p align="center"><strong>A decision support platform for post-fire recovery analysis and intervention prioritization.</strong></p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/.NET-9-512BD4?logo=dotnet&amp;logoColor=white" alt=".NET 9" />
+  <img src="https://img.shields.io/badge/React-19-20232A?logo=react&amp;logoColor=61DAFB" alt="React 19" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&amp;logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Python-3.10-3776AB?logo=python&amp;logoColor=white" alt="Python 3.10" />
+  <img src="https://img.shields.io/badge/SQL%20Server-CC2927" alt="SQL Server" />
+  <img src="https://img.shields.io/badge/MapLibre%20GL-4264FB" alt="MapLibre GL" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/beytullahatasoy/ReGreen/actions/workflows/backend-ci.yml"><img src="https://github.com/beytullahatasoy/ReGreen/actions/workflows/backend-ci.yml/badge.svg?branch=main" alt="Backend CI status" /></a>
+  <a href="https://github.com/beytullahatasoy/ReGreen/actions/workflows/frontend-ci.yml"><img src="https://github.com/beytullahatasoy/ReGreen/actions/workflows/frontend-ci.yml/badge.svg?branch=main" alt="Frontend CI status" /></a>
+</p>
 
 ReGreen is being developed for the Huawei ICT Competition – Innovation Track. It combines satellite data and machine learning to estimate vegetation recovery gaps after wildfires, helping experts decide where to direct limited teams and resources. Organisation and community workspaces connect these assessments with field activities, volunteer participation, and observations.
 
